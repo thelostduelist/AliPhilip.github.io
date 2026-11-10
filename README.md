@@ -8,7 +8,7 @@ This repository contains the static portfolio published as Ali Philip's GitHub P
 
 | Page | What it contains |
 | --- | --- |
-| [`index.html`](index.html) | Homepage, selected projects, and an Events section with HackRU / Jot. Astrolings is listed as a prototype with no project link. |
+| [`index.html`](index.html) | Homepage, selected projects, and an Events section with HackRU / Jot. |
 | [`research.html`](research.html) | Notes on the multi-band CAS analysis, candidate sample, measurements, and limitations. |
 | [`coursework.html`](coursework.html) | Coursework and independent project notes. |
 
@@ -23,5 +23,7 @@ The [Casper CAS / E+A website](https://aliphilip05.github.io/Casper-Analysis-Of-
 ## Portfolio entries
 
 - Events currently includes HackRU Fall 2026 (October 10–11), the Jot study companion, Ali’s database work, and the public team repository.
-- Astrolings is presented as an in-development physics-learning prototype. Its card deliberately has no repository, demo, or project link.
+- Odysseus links to the open-source self-hosted AI workspace and its project site.
+- Physics Simulation links to the Rust project exploring stellar collapse, relativistic effects, and black-hole imaging.
+- The shared visual theme uses purple accents across the site.
 - The shared navigation, page titles, headers, and footers use **Aliphilip**.
