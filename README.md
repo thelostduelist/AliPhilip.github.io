@@ -8,7 +8,7 @@ This repository contains the static portfolio published as Ali Philip's GitHub P
 
 | Page | What it contains |
 | --- | --- |
-| [`index.html`](index.html) | Homepage, selected projects, and an Events section with HackRU / Jot. |
+| [`index.html`](index.html) | Homepage, selected projects, and an Events section with the Python web scraping workshop and HackRU / Jot. |
 | [`research.html`](research.html) | Notes on the multi-band CAS analysis, candidate sample, measurements, and limitations. |
 | [`coursework.html`](coursework.html) | Coursework and independent project notes. |
 
@@ -23,7 +23,9 @@ The [Casper CAS / E+A website](https://aliphilip05.github.io/Casper-Analysis-Of-
 ## Portfolio entries
 
 - Events currently includes HackRU Fall 2026 (October 10–11), the Jot study companion, Ali’s database work, and the public team repository.
-- Odysseus links to the open-source self-hosted AI workspace and its project site.
+- Cardfight!! Vanguard simulator links to the fan-made Rust desktop prototype and its game guide.
 - Physics Simulation links to the Rust project exploring stellar collapse, relativistic effects, and black-hole imaging.
-- The shared visual theme uses purple accents across the site.
+- The shared visual theme uses blue accents across the site.
+- The header and footer use a transparent bridge-only mark based on the bridge in the BTHS emblem. See `assets/README.md` for provenance.
+- The Python web scraping workshop ran at CSI Tech Futures Lab on November 5, 12, and 17, 2026, from 12:30 to 1:30 p.m. Topics include Requests, Beautiful Soup, CSS selectors, and CSV export in Google Colab.
 - The shared navigation, page titles, headers, and footers use **Aliphilip**.

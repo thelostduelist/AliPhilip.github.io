@@ -1,0 +1,4 @@
+# Portfolio assets
+
+- `bridge.webp`: bridge-only cutout adapted using the built-in image editing tool from the bridge illustration in Brooklyn Technical High School’s official header logo, https://www.bths.edu/pics/header_logo.png (retrieved November 29, 2026). The school name, circular borders, and drafting tools are removed. This adapted image is not an official school logo. Prompt: “Keep only the central Manhattan Bridge illustration; remove all text, rings, borders, drafting instruments and background; preserve the three-quarter perspective and navy linework; transparent background.”
+- `cardfight-vanguard.webp`: title-screen screenshot from AliPhilip05/CardfightSimulator, `CF-Vanguard/docs/images/title-screen.png`. The project is a fan-made prototype; character and card-game artwork belongs to its respective owners.
