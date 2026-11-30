@@ -3,155 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#142238">
-  <meta name="description" content="Aliphilip: Ali Philip's astronomy research, software projects, coursework, and hackathon experiences.">
-  <title>Aliphilip — Ali Philip</title>
+  <meta name="theme-color" content="#0b2540">
+  <meta name="description" content="Ali Philip's personal website: software engineering, astronomy research, and Python workshops.">
+  <title>Ali Philip — Aliphilip</title>
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Aliphilip home"><img class="brand-bridge" src="assets/bridge.webp" alt="" width="64" height="42"><span>Aliphilip</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Toggle navigation</span></button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a class="nav-link current" aria-current="page" href="index.html">Home</a>
-        <a class="nav-link" href="research.html">Research</a>
-        <a class="nav-link" href="coursework.html">Coursework &amp; notes</a>
-        <a class="nav-link" href="#events">Events</a>
-        <a class="nav-github" href="https://github.com/AliPhilip05" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </header>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Aliphilip home"><img class="brand-bridge" src="assets/bridge.webp" alt="" width="64" height="42"><span>Aliphilip</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Toggle navigation</span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a class="nav-link current" aria-current="page" href="index.html">Home</a><a class="nav-link" href="#projects">Projects</a><a class="nav-link" href="research.html">Research</a><a class="nav-link" href="coursework.html">Notes</a><a class="nav-link" href="#events">Events</a><a class="nav-github" href="https://github.com/AliPhilip05" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+  </div></header>
 
   <main id="main">
-    <section class="hero page-width">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-rule"></span> ALI PHILIP <span class="eyebrow-sep">/</span> SELECTED WORK</p>
-        <h1>Curiosity, made<br><em>practical.</em></h1>
-        <p class="hero-lede">I work across astronomy, software, and data structures—building projects that make complex ideas easier to explore.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#projects">Explore selected work <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="research.html">Visit research <span aria-hidden="true">↗</span></a>
+    <section class="masthead terminal-hero" aria-labelledby="home-title">
+      <div class="terminal-shell page-width">
+        <div class="terminal-titlebar"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>hello.asm</span><span class="terminal-platform">NASM / LINUX x86-64</span></div>
+        <div class="terminal-workspace">
+          <div class="assembly-panel" aria-label="Assembly source that prints Ali Philip"><pre><code><span class="asm-comment">; hello.asm — Linux x86-64, NASM</span>
+<span class="asm-keyword">section</span> .data
+    name db <span class="asm-string">"Ali Philip"</span>, 10
+    name_len equ $ - name
+
+<span class="asm-keyword">section</span> .text
+    <span class="asm-keyword">global</span> _start
+
+_start:
+    <span class="asm-instruction">mov</span> eax, 1              <span class="asm-comment">; write</span>
+    <span class="asm-instruction">mov</span> edi, 1              <span class="asm-comment">; stdout</span>
+    <span class="asm-instruction">lea</span> rsi, [rel name]
+    <span class="asm-instruction">mov</span> edx, name_len
+    <span class="asm-instruction">syscall</span>
+
+    <span class="asm-instruction">mov</span> eax, 60             <span class="asm-comment">; exit</span>
+    <span class="asm-instruction">xor</span> edi, edi
+    <span class="asm-instruction">syscall</span></code></pre></div>
+          <div class="terminal-output">
+            <p class="terminal-prompt"><span>~/projects</span> $ ./hello</p>
+            <p class="masthead-kicker">SOFTWARE ENGINEERING / ASTRONOMY / TEACHING</p>
+            <h1 id="home-title">Ali Philip<span class="terminal-cursor" aria-hidden="true">_</span></h1>
+            <p class="terminal-exit">Process exited with code 0.</p>
+            <p class="masthead-lede">I write software, study galaxies, and teach Python.<br> Here are a few things I’ve been working on.</p>
+            <div class="hero-actions"><a class="button button-blue" href="#projects">My projects <span aria-hidden="true">↓</span></a><a class="button button-outline" href="research.html">Research notes <span aria-hidden="true">↗</span></a></div>
+          </div>
         </div>
-        <div class="hero-footnote"><span class="status-mark"></span> Research · software · learning in public</div>
-      </div>
-      <div class="hero-art code-art" role="img" aria-label="Stylized Rust code editor showing an is_alive heartbeat check">
-        <div class="code-window-top">
-          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="code-tab"><span class="language-symbol">R</span> main.rs</span>
-          <span class="language-tag">RUST / C++</span>
-        </div>
-        <div class="code-editor">
-          <div class="code-gutter" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span></div>
-          <pre class="code-block"><code><span class="code-keyword">use</span> std::time::{Duration, Instant};
-<span class="code-keyword">fn</span> <span class="code-blue">is_alive</span>(since: Instant) -> <span class="code-blue">bool</span> {
-  since.elapsed() &lt; Duration::from_secs(5)
-}
-<span class="code-keyword">fn</span> <span class="code-blue">main</span>() {
-  <span class="code-keyword">let</span> heartbeat = Instant::now();
-  <span class="code-blue">println!</span>(<span class="code-string">"I am alive: {}"</span>, is_alive(heartbeat));
-}</code></pre>
-        </div>
-        <div class="terminal-preview"><span>~/projects</span><strong>$ cargo run</strong><span class="terminal-output">I am alive: true <b>●</b></span></div>
-        <div class="art-caption"><span>RUST</span><span>C++</span><span>BUILD · ITERATE · LEARN</span></div>
+        <div class="terminal-status"><span>hello.asm</span><span>UTF-8</span><a href="assets/hello.asm" download>Download source ↓</a></div>
       </div>
     </section>
 
-    <section class="selected-work page-width" id="projects">
-      <div class="section-heading">
-        <div><p class="eyebrow"><span class="eyebrow-rule"></span> A FEW THINGS I’VE BUILT</p><h2>Selected <em>projects.</em></h2></div>
-        <a class="text-link heading-link" href="https://github.com/AliPhilip05?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a>
-      </div>
+    <section class="projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading page-width"><div><p class="eyebrow">SOFTWARE &amp; RESEARCH</p><h2 id="projects-title">A few projects.</h2></div><a class="text-link" href="https://github.com/AliPhilip05?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a></div>
+      <article class="feature feature-research page-width">
+        <div class="feature-copy"><p class="eyebrow">01 / CASPER · ASTRONOMY</p><h3>Looking at<br>galaxy structure.</h3><p>I’m exploring how galaxy structure changes across Rubin Observatory’s six photometric bands, using Concentration, Asymmetry, and Smoothness measurements.</p><p>The current workflow is preliminary. My research notes explain the candidate sample, the measurements, and what still needs to be validated.</p><div class="feature-links"><a class="button button-dark" href="research.html#cas">Read the research <span aria-hidden="true">→</span></a><a class="text-link" href="https://aliphilip05.github.io/Casper-Analysis-Of-E-Galaxies-/" target="_blank" rel="noopener noreferrer">Casper website ↗</a></div><p class="project-tools">Rust · Python · LSST DP0.2</p></div>
+        <figure class="research-photo"><img src="assets/whirlpool-galaxy.webp" alt="Hubble’s detailed view of the Whirlpool Galaxy, with blue spiral arms and its golden companion galaxy" width="1600" height="1110" loading="lazy"><figcaption><a href="https://esahubble.org/images/heic0506a/" target="_blank" rel="noopener noreferrer">M51 · NASA, ESA, S. Beckwith &amp; the Hubble Heritage Team</a><span>Illustrative image; not part of my candidate sample.</span></figcaption></figure>
+      </article>
 
-      <div class="project-grid">
-        <article class="project-card project-featured">
-          <div class="project-meta"><span class="project-number">01</span><span class="project-type">RESEARCH · ASTROPHYSICS</span></div>
-          <div class="project-art project-art-galaxy" aria-hidden="true"><span class="mini-orbit"></span><span class="mini-core"></span><span class="mini-point"></span></div>
-          <h3>Multi-band CAS analysis of E+A galaxies</h3>
-          <p>A preliminary workflow for examining candidate post-starburst galaxy structure across Rubin Observatory’s six photometric bands.</p>
-          <div class="tag-list"><span>LSST DP0.2</span><span>Galaxy morphology</span><span>Rust · Python</span></div>
-          <div class="card-links"><a href="research.html#cas">Read the research notes <span aria-hidden="true">→</span></a><a href="https://aliphilip05.github.io/Casper-Analysis-Of-E-Galaxies-/" target="_blank" rel="noopener noreferrer">Open Casper website <span aria-hidden="true">↗</span></a></div>
-        </article>
+      <div class="game-section"><article class="feature feature-game page-width" id="cardfight-vanguard">
+        <a class="game-image" href="https://github.com/AliPhilip05/CardfightSimulator" target="_blank" rel="noopener noreferrer" aria-label="Open the Cardfight Vanguard simulator repository"><img src="assets/cardfight-vanguard.webp" alt="My Cardfight Vanguard prototype title screen with Aichi and Kai" width="1440" height="903" loading="lazy"></a>
+        <div class="feature-copy"><p class="eyebrow">02 / CARDFIGHT!! VANGUARD · RUST</p><h3>Stand up,<br>Vanguard!</h3><p>A fan-made desktop simulator set in the Limit Break and Break Ride era. It has Story Mode, CPU fights, and a searchable library of 2,083 card entries.</p><p>It’s a playable prototype with simplified rules and abilities that are still being developed.</p><div class="feature-links"><a class="button button-dark" href="https://github.com/AliPhilip05/CardfightSimulator" target="_blank" rel="noopener noreferrer">View the simulator <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/AliPhilip05/CardfightSimulator/blob/main/CF-Vanguard/README.md" target="_blank" rel="noopener noreferrer">Game guide ↗</a></div><p class="project-tools">Rust · Desktop · Card game systems</p></div>
+      </article></div>
 
-        <article class="project-card">
-          <div class="project-meta"><span class="project-number">02</span><span class="project-type">INDEPENDENT · RUST</span></div>
-          <div class="project-art project-art-chess" aria-hidden="true"><span>♞</span><i></i><i></i><i></i><i></i></div>
-          <h3>Chess Project</h3>
-          <p>A self-directed Rust project built around a chess experience, with a staged roadmap for game modes, a web interface, and an engine.</p>
-          <div class="tag-list"><span>Rust</span><span>Game systems</span></div>
-          <div class="card-links"><a href="coursework.html#chess">Read project notes <span aria-hidden="true">→</span></a><a href="https://github.com/AliPhilip05/ChessProject" target="_blank" rel="noopener noreferrer">Open repository <span aria-hidden="true">↗</span></a></div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta"><span class="project-number">03</span><span class="project-type">COURSEWORK · CSC 326</span></div>
-          <div class="project-art project-art-queue" aria-hidden="true"><span class="queue-node">01</span><span class="queue-line"></span><span class="queue-node">02</span><span class="queue-line"></span><span class="queue-node queue-node-accent">03</span></div>
-          <h3>Patient flow manager</h3>
-          <p>An interactive hospital workflow assignment combining patient lookup with priority-based operating-room scheduling.</p>
-          <div class="tag-list"><span>C++</span><span>Hash table</span><span>Priority queue</span></div>
-          <div class="card-links"><a href="coursework.html#patients">Read coursework notes <span aria-hidden="true">→</span></a><a href="https://github.com/AliPhilip05/Patients-Managment" target="_blank" rel="noopener noreferrer">Open repository <span aria-hidden="true">↗</span></a></div>
-        </article>
-
-        <article class="project-card" id="cardfight-vanguard">
-          <div class="project-meta"><span class="project-number">04</span><span class="project-type">INDEPENDENT · RUST</span></div>
-          <div class="project-art project-art-vanguard"><img src="assets/cardfight-vanguard.webp" alt="Cardfight Vanguard prototype title screen with Aichi and Kai" loading="lazy" width="2880" height="1806"></div>
-          <h3>Cardfight!! Vanguard simulator</h3>
-          <p>A fan-made Rust desktop prototype set in the Limit Break and Break Ride era, with Story Mode, CPU fights, and a searchable library of 2,083 card entries.</p>
-          <div class="tag-list"><span>Rust</span><span>Card game systems</span><span>Desktop prototype</span></div>
-          <div class="card-links"><a href="https://github.com/AliPhilip05/CardfightSimulator" target="_blank" rel="noopener noreferrer">Open repository <span aria-hidden="true">↗</span></a><a href="https://github.com/AliPhilip05/CardfightSimulator/blob/main/CF-Vanguard/README.md" target="_blank" rel="noopener noreferrer">Game guide <span aria-hidden="true">↗</span></a></div>
-        </article>
-        <article class="project-card" id="black-hole-physics">
-          <div class="project-meta"><span class="project-number">05</span><span class="project-type">INDEPENDENT · RUST</span></div>
-          <div class="project-art project-art-blackhole" aria-hidden="true"><span class="blackhole-disk"></span><span class="blackhole-photon-ring"></span><span class="blackhole-horizon"></span><span class="blackhole-caption">SPACETIME · LENSING · COLLAPSE</span></div>
-          <h3>Stellar collapse &amp; black-hole imaging</h3>
-          <p>An educational Rust desktop project exploring stellar and relativistic collapse, Schwarzschild spacetime, gravitational lensing, and black-hole imaging.</p>
-          <div class="tag-list"><span>Rust</span><span>Relativity</span><span>Black-hole imaging</span></div>
-          <div class="card-links"><a href="https://github.com/AliPhilip05/physics-simulation" target="_blank" rel="noopener noreferrer">View the project <span aria-hidden="true">↗</span></a></div>
-        </article>
+      <div class="other-projects page-width"><p class="eyebrow">MORE FROM MY REPOSITORIES</p>
+        <article class="project-row" id="black-hole-physics"><span class="row-number">03</span><div><h3>Stellar collapse &amp; black holes</h3><p>A Rust desktop project exploring stellar collapse, Schwarzschild spacetime, gravitational lensing, and black-hole imaging.</p></div><a class="text-link" href="https://github.com/AliPhilip05/physics-simulation" target="_blank" rel="noopener noreferrer">Repository ↗</a></article>
+        <article class="project-row"><span class="row-number">04</span><div><h3>Chess Project</h3><p>A self-directed Rust project, with plans for a guessing game, a web interface, and a chess engine.</p><a class="inline-note" href="coursework.html#chess">Project notes →</a></div><a class="text-link" href="https://github.com/AliPhilip05/ChessProject" target="_blank" rel="noopener noreferrer">Repository ↗</a></article>
+        <article class="project-row"><span class="row-number">05</span><div><h3>Patient flow manager</h3><p>A CSC 326 group assignment in C++: patient lookup with a hash table and operating-room scheduling with a priority queue.</p><a class="inline-note" href="coursework.html#patients">Coursework notes →</a></div><a class="text-link" href="https://github.com/AliPhilip05/Patients-Managment" target="_blank" rel="noopener noreferrer">Repository ↗</a></article>
       </div>
     </section>
 
     <section class="events-section page-width" id="events" aria-labelledby="events-title">
-      <div class="section-heading">
-        <div><p class="eyebrow"><span class="eyebrow-rule"></span> BUILDING &amp; LEARNING WITH OTHERS</p><h2 id="events-title">Events &amp; <em>workshops.</em></h2></div>
-      </div>
+      <div class="section-heading"><div><p class="eyebrow">OUTSIDE MY OWN PROJECTS</p><h2 id="events-title">Workshops &amp; events.</h2></div></div>
       <article class="event-card" id="python-web-scraping" aria-labelledby="workshop-title">
-        <div class="event-date"><span>PYTHON WORKSHOP</span><strong>5 · 12 · 17</strong><span>NOVEMBER 2026</span><span class="event-duration">12:30–1:30 P.M.</span></div>
-        <div class="event-content">
-          <p class="eyebrow">CSI TECH FUTURES LAB · THREE SESSIONS</p>
-          <h3 id="workshop-title">Web scraping with Python.</h3>
-          <p>I ran a beginner-friendly, three-session workshop on collecting web data with Python in Google Colab. Students worked with a public practice website, moving from reading HTML to collecting quotes and authors and exporting a CSV file.</p>
-          <p><strong>Run dates:</strong> <time datetime="2026-11-05">November 5</time>, <time datetime="2026-11-12">12</time>, and <time datetime="2026-11-17">17, 2026</time>, from 12:30 to 1:30 p.m.</p>
-          <div class="workshop-sessions"><div><span>01 / FIRST SCRAPER</span><p>Fetch a page with Requests and parse its HTML with Beautiful Soup.</p></div><div><span>02 / COLLECT DATA</span><p>Use CSS selectors and loops to pair quotes with their authors.</p></div><div><span>03 / EXPORT A CSV</span><p>Save a small dataset that opens in Excel or Google Sheets.</p></div></div>
-          <div class="tag-list"><span>Python</span><span>Requests</span><span>Beautiful Soup</span><span>Google Colab</span></div>
-        </div>
+        <div class="event-date"><span>NOVEMBER 2026</span><strong>5 · 12 · 17</strong><span>PYTHON WORKSHOP</span><span class="event-duration">12:30–1:30 P.M.</span></div>
+        <div class="event-content"><p class="eyebrow">CSI TECH FUTURES LAB · THREE SESSIONS</p><h3 id="workshop-title">Web scraping with Python</h3><p>I ran a beginner workshop in Google Colab. We started with reading a webpage, collected quotes and authors from a public practice site, and saved the results as a CSV.</p><p class="run-dates"><strong>Run dates:</strong> <time datetime="2026-11-05">November 5</time>, <time datetime="2026-11-12">12</time>, and <time datetime="2026-11-17">17, 2026</time> · 12:30–1:30 p.m.</p><div class="workshop-sessions"><div><span>SESSION 1</span><h4>Your first scraper</h4><p>Requests, a little HTML, and Beautiful Soup.</p></div><div><span>SESSION 2</span><h4>Quotes &amp; authors</h4><p>CSS selectors and loops to collect a small dataset.</p></div><div><span>SESSION 3</span><h4>Save your work</h4><p>Export a CSV that opens in Excel or Google Sheets.</p></div></div></div>
       </article>
-      <article class="event-card" aria-labelledby="hackru-title">
-        <div class="event-date"><span>HACKATHON</span><strong>10–11</strong><span>OCTOBER 2026</span><span class="event-duration">24 HOURS</span></div>
-        <div class="event-content">
-          <p class="eyebrow">RUTGERS UNIVERSITY · HACKRU FALL 2026</p>
-          <h3 id="hackru-title">Jot: a study companion, built in a day.</h3>
-          <p>At the 24-hour HackRU, I helped build Jot, a browser-based AI study companion that uses shared-screen context and course materials for tutoring and study resources.</p>
-          <p><strong>My contribution:</strong> database design for classes, course materials, user profiles, and assessments. Marc worked on the frontend, and Allen handled the project boilerplate.</p>
-          <div class="tag-list"><span>Database design</span><span>Education</span><span>Team project</span></div>
-          <div class="event-links"><a class="text-link" href="https://github.com/allenz2423/hackruf26" target="_blank" rel="noopener noreferrer">View the Jot project <span aria-hidden="true">↗</span></a><a class="text-link" href="https://www.hackru.org/" target="_blank" rel="noopener noreferrer">About HackRU <span aria-hidden="true">↗</span></a></div>
-        </div>
-      </article>
-    </section>
-
-    <section class="crosslink page-width" aria-label="Casper research project">
-      <div class="crosslink-mark" aria-hidden="true">C<span>+</span></div>
-      <div class="crosslink-copy"><p class="eyebrow">A PROJECT WITH ITS OWN SPACE</p><h2>Explore the Casper E+A project.</h2><p>Visit its dedicated GitHub repository for the research overview, implementation, and project materials.</p></div>
-      <div class="crosslink-actions"><a class="button button-light" href="https://aliphilip05.github.io/Casper-Analysis-Of-E-Galaxies-/">Open CAS dashboard <span aria-hidden="true">↗</span></a><a class="crosslink-repo-link" href="https://github.com/AliPhilip05/Casper-Analysis-Of-E-Galaxies-" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
-    </section>
-
-    <section class="next-steps page-width">
-      <a class="next-card" href="research.html"><span class="next-index">01 / RESEARCH</span><strong>Methods, context, and current limitations</strong><span class="next-arrow" aria-hidden="true">↗</span></a>
-      <a class="next-card" href="coursework.html"><span class="next-index">02 / COURSEWORK &amp; NOTES</span><strong>Assignments and independent project notes</strong><span class="next-arrow" aria-hidden="true">↗</span></a>
+      <article class="event-card" aria-labelledby="hackru-title"><div class="event-date"><span>OCTOBER 2026</span><strong>10–11</strong><span>HACKRU · 24 HOURS</span></div><div class="event-content"><p class="eyebrow">RUTGERS UNIVERSITY · HACKRU FALL 2026</p><h3 id="hackru-title">Jot, built in a day</h3><p>At HackRU, I worked on Jot, a browser-based AI study companion using shared-screen context and course materials. I designed the database for classes, materials, user profiles, and assessments. Marc worked on the frontend, and Allen handled the boilerplate.</p><div class="event-links"><a class="text-link" href="https://github.com/allenz2423/hackruf26" target="_blank" rel="noopener noreferrer">Team repository ↗</a><a class="text-link" href="https://www.hackru.org/" target="_blank" rel="noopener noreferrer">About HackRU ↗</a></div></div></article>
     </section>
   </main>
 
-  <footer class="site-footer page-width"><a class="brand footer-brand" href="index.html"><img class="brand-bridge" src="assets/bridge.webp" alt="" width="64" height="42"><span>Aliphilip</span></a><span>Ali Philip <span class="footer-sep">·</span> <span id="year">2026</span></span><a href="https://github.com/AliPhilip05" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a></footer>
+  <footer class="site-footer"><div class="footer-inner page-width"><div><a class="brand footer-brand" href="index.html"><img class="brand-bridge" src="assets/bridge.webp" alt="" width="64" height="42"><span>Aliphilip</span></a><p>Ali Philip · Software engineering, astronomy &amp; teaching.</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="research.html">Research</a><a href="coursework.html">Coursework &amp; notes</a><a href="index.html#events">Events</a><a href="https://github.com/AliPhilip05" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav><span class="copyright">© <span id="year">2026</span> Ali Philip</span></div></footer>
 </body>
 </html>

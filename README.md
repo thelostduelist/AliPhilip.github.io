@@ -25,7 +25,9 @@ The [Casper CAS / E+A website](https://aliphilip05.github.io/Casper-Analysis-Of-
 - Events currently includes HackRU Fall 2026 (October 10–11), the Jot study companion, Ali’s database work, and the public team repository.
 - Cardfight!! Vanguard simulator links to the fan-made Rust desktop prototype and its game guide.
 - Physics Simulation links to the Rust project exploring stellar collapse, relativistic effects, and black-hole imaging.
-- The shared visual theme uses blue accents across the site.
+- The shared design uses a navy navigation bar, a full-size terminal masthead with a real assembly program, large serif headings, and blue accents. The homepage introduces Ali directly, gives the research and Vanguard projects larger features, and keeps the smaller projects in a compact list.
+- The header introduces Software Engineering before Astronomy and Teaching.
+- Visual inspiration: https://www.heckoffcommie.com/home . Only general composition and typography cues are used; its copy, logos, photographs, and page sections are not copied.
 - The header and footer use a transparent bridge-only mark based on the bridge in the BTHS emblem. See `assets/README.md` for provenance.
 - The Python web scraping workshop ran at CSI Tech Futures Lab on November 5, 12, and 17, 2026, from 12:30 to 1:30 p.m. Topics include Requests, Beautiful Soup, CSS selectors, and CSV export in Google Colab.
 - The shared navigation, page titles, headers, and footers use **Aliphilip**.
