@@ -27,7 +27,7 @@ The [Casper CAS / E+A website](https://aliphilip05.github.io/Casper-Analysis-Of-
 - Physics Simulation links to the Rust project exploring stellar collapse, relativistic effects, and black-hole imaging.
 - The shared design uses a full-bleed programming image with a bold uppercase name, a white homepage navigation bar beneath the image, large serif project headings, and blue accents. The homepage introduces Ali directly, gives the research and Vanguard projects larger features, and keeps the smaller projects in a compact list.
 - The header introduces Software Engineering before Astronomy and Teaching.
-- Homepage masthead inspiration: https://astrothesaurus.org/ . The full-width image and low-positioned white title inform the composition. The programming artwork and portfolio copy are original. The title stays selectable HTML text.
+- Homepage masthead inspiration: https://astrothesaurus.org/ . The full-width image and low-positioned white title inform the composition. The header uses a real photograph by Luca Bravo on Unsplash. See assets/README.md for attribution and license. The title stays selectable HTML text.
 - Earlier visual inspiration: https://www.heckoffcommie.com/home . Only general composition and typography cues are used; its copy, logos, photographs, and page sections are not copied.
 - The header and footer use a transparent bridge-only mark based on the bridge in the BTHS emblem. See `assets/README.md` for provenance.
 - The Python web scraping workshop ran at CSI Tech Futures Lab on November 5, 12, and 17, 2026, from 12:30 to 1:30 p.m. Topics include Requests, Beautiful Soup, CSS selectors, and CSV export in Google Colab.
