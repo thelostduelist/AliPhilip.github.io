@@ -277,84 +277,51 @@ a:focus-visible,button:focus-visible {outline:3px solid #4b96d9;outline-offset:5
   *,*:before,*:after {transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
 
-/* A real, selectable assembly program replaces the image in the masthead. */
-.terminal-hero {
-  padding:55px 0 85px;
-  text-align:left;
-  background:#07121d
-}
-.terminal-shell {
-  overflow:hidden;
-  border:1px solid #36516a;
-  border-radius:5px;
-  background:#0c1b2a
-}
-.terminal-titlebar {
-  min-height:45px;
-  display:flex;
-  align-items:center;
-  gap:22px;
-  padding:0 20px;
-  background:#182d40;
-  border-bottom:1px solid #36516a;
-  color:#d6e4ef;
-  font:11px var(--mono)
-}
-.terminal-dots {display:flex;gap:7px}
-.terminal-dots i {width:9px;height:9px;border-radius:50%;background:#65849e}
-.terminal-dots i:first-child {background:#9cb8ce}
-.terminal-dots i:last-child {background:#3e698b}
-.terminal-platform {margin-left:auto;font-size:9px;color:#a9bfce}
-.terminal-workspace {display:grid;grid-template-columns:1fr 1.15fr}
-.assembly-panel {
-  padding:32px 25px;
-  background:#091522;
-  border-right:1px solid #2b4257;
-  overflow:auto
-}
-.assembly-panel pre {margin:0;color:#d9e5ee;font:12px/1.75 var(--mono);tab-size:4}
-.assembly-panel code {font:inherit}
-.asm-comment {color:#8098ac}
-.asm-keyword {color:#86baff}
-.asm-instruction {color:#a9d5f0}
-.asm-string {color:#d5e7b8}
-.terminal-output {padding:37px 38px 32px;align-self:center;min-width:0}
-.terminal-prompt {margin:0 0 35px;color:#dce8f2;font:12px/1.6 var(--mono)}
-.terminal-prompt>span {color:#7faccf}
-.terminal-output .masthead-kicker {margin-bottom:16px;font-size:9px;letter-spacing:.09em;line-height:1.6;color:#adc3d5}
-.terminal-hero h1 {font-size:clamp(58px,7.3vw,98px);letter-spacing:-.065em;white-space:nowrap;text-shadow:none}
-.terminal-cursor {color:#86baff;font:400 .6em var(--mono);margin-left:3px}
-.terminal-exit {margin:15px 0 0;color:#819caf;font:10px/1.5 var(--mono)}
-.terminal-output .masthead-lede {margin:24px 0;color:#c7d7e3;font-size:14px;line-height:1.8;text-shadow:none}
-.terminal-output .hero-actions {justify-content:flex-start;gap:12px}
-.terminal-output .button {padding-inline:15px;font-size:9px;gap:12px}
-.terminal-status {display:flex;align-items:center;gap:22px;padding:10px 20px;background:#152c40;color:#a8c5dc;font:9px var(--mono);border-top:1px solid #36516a}
-.terminal-status a {margin-left:auto;color:#d3e5f3;text-decoration:none}
-.terminal-status a:hover {text-decoration:underline}
-@media(max-width:1000px) and (min-width:781px) {
-  .terminal-workspace {grid-template-columns:1fr 1fr}
-  .assembly-panel {padding:28px 19px}
-  .assembly-panel pre {font-size:10px}
-  .terminal-output {padding:28px 22px}
-  .terminal-hero h1 {font-size:64px}
+/* Homepage masthead: a full-bleed programming image with an editable title. */
+.home-masthead {position:relative;isolation:isolate;min-height:520px;height:min(850px,calc(100svh - 78px));display:flex;align-items:flex-end;overflow:hidden;background:#08121d;color:#fff}
+.home-masthead-image {position:absolute;z-index:-2;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 42%}
+.home-masthead:after {content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(5,12,21,.04) 30%,rgba(5,12,21,.3) 55%,rgba(5,12,21,.88) 100%)}
+.home-masthead-content {display:flex;align-items:flex-end;justify-content:space-between;gap:32px;padding-block:70px}
+.home-title-lockup {display:flex;align-items:center;gap:30px;min-width:0}
+.home-code-mark {flex:none;font:700 clamp(36px,5vw,66px)/1 var(--mono);letter-spacing:-.14em;color:#fff;padding-right:6px}
+.home-masthead-kicker {margin:0 0 12px;font:650 11px/1.6 var(--sans);letter-spacing:.2em;color:#d6e3ed}
+.home-masthead h1 {margin:0;font:800 clamp(48px,7vw,96px)/1.06 var(--sans);letter-spacing:.065em;text-transform:uppercase;text-wrap:balance}
+.home-masthead-description {margin:18px 0 0;font:400 18px/1.6 var(--sans);color:#e4eaf0}
+.home-scroll {display:grid;place-items:center;flex:none;width:48px;height:48px;border:1px solid #a1adba;border-radius:50%;text-decoration:none;font-size:27px;line-height:1;color:#fff;transition:background .15s}
+.home-scroll:hover {background:rgba(255,255,255,.15)}
+.home-navigation {background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.home-navigation .brand {font:750 22px var(--sans);letter-spacing:-.04em}
+.home-navigation .brand-bridge {filter:none}
+.home-navigation .nav-link,.home-navigation .nav-github {color:var(--ink);font-size:11px}
+.home-navigation .nav-link:hover,.home-navigation .nav-github:hover {color:var(--blue)}
+.home-navigation .nav-link.current:after {background:var(--blue)}
+.home-navigation .nav-github {border-color:var(--line)}
+.home-navigation .nav-github:hover {background:var(--blue-soft)}
+@media(max-width:1000px) {
+  .home-masthead h1 {font-size:clamp(48px,8vw,80px)}
+  .home-title-lockup {gap:24px}
+  .home-masthead-kicker {font-size:10px;letter-spacing:.15em}
 }
 @media(max-width:780px) {
-  .terminal-hero {min-height:0;padding:32px 0 65px}
-  .terminal-workspace {grid-template-columns:1fr}
-  .terminal-output {grid-row:1;padding:30px 24px}
-  .terminal-hero h1 {font-size:68px}
-  .terminal-prompt {margin-bottom:25px;font-size:11px}
-  .terminal-output .masthead-kicker {font-size:8px;letter-spacing:.06em}
-  .terminal-output .masthead-lede {font-size:13px;margin:20px 0}
-  .assembly-panel {grid-row:2;border-right:0;border-top:1px solid #2b4257;padding:24px}
-  .assembly-panel pre {font-size:11px;line-height:1.6}
-  .terminal-titlebar {gap:15px;padding-inline:16px}
-  .terminal-platform {font-size:8px}
-  .terminal-status {padding-inline:16px;gap:15px}
+  .home-masthead {height:calc(90svh - 70px);min-height:500px;max-height:780px}
+  .home-masthead-image {object-position:59% center}
+  .home-masthead-content {padding-block:44px;gap:16px}
+  .home-title-lockup {display:block}
+  .home-code-mark {display:block;margin:0 0 24px;font-size:40px}
+  .home-masthead h1 {font-size:clamp(39px,9.6vw,70px);letter-spacing:.04em}
+  .home-masthead-kicker {max-width:360px;font-size:9px;letter-spacing:.12em}
+  .home-masthead-description {max-width:350px;font-size:16px;margin-top:14px}
+  .home-scroll {width:38px;height:38px;font-size:22px;margin-bottom:3px}
+  .home-navigation .menu-toggle {color:var(--ink);border-color:var(--line)}
+  .home-navigation .menu-icon,.home-navigation .menu-icon:before,.home-navigation .menu-icon:after {background:var(--ink)}
+  .home-navigation .menu-toggle[aria-expanded=true] .menu-icon {background:transparent}
+  .home-navigation .primary-nav {background:#fff;border-color:var(--line)}
+  .home-navigation .nav-link {border-color:var(--line)}
 }
-@media(max-width:360px) {
-  .terminal-output {padding-inline:18px}
-  .terminal-hero h1 {font-size:58px}
-  .terminal-output .hero-actions {align-items:stretch;flex-direction:column}
-  .terminal-platform {font-size:7px}
+@media(max-width:380px) {
+  .home-masthead-content {gap:10px}
+  .home-masthead h1 {font-size:37px}
+  .home-masthead-kicker {font-size:8px}
+  .home-masthead-description {font-size:15px}
+  .home-scroll {width:32px;height:32px}
 }

@@ -8,4 +8,7 @@
 
 - `whirlpool-galaxy.webp`: Hubble’s Whirlpool Galaxy (M51) image, NASA, ESA, S. Beckwith (STScI), and the Hubble Heritage Team (STScI/AURA). Source: https://esahubble.org/images/heic0506a/ . Download: https://cdn.esahubble.org/archives/images/publicationjpg/heic0506a.jpg . Used for illustration, not as a candidate in the Casper dataset.
 
-- `hello.asm`: the NASM/Linux x86-64 assembly source displayed in the homepage terminal. It writes “Ali Philip” and a newline to standard output, then exits successfully. Build on Linux with `nasm -f elf64 hello.asm -o hello.o && ld hello.o -o hello`.
+- `hello.asm`: the archived NASM/Linux x86-64 assembly source from the previous homepage terminal. It writes “Ali Philip” and a newline to standard output, then exits successfully. Build on Linux with `nasm -f elf64 hello.asm -o hello.o && ld hello.o -o hello`.
+
+
+- `programmer-workstation.webp`: original AI-generated programming workstation illustration, created with the built-in image generation tool on December 8, 2026. It depicts fictional equipment and code, not Ali’s actual desk. Prompt: “Wide editorial photograph of a software developer’s workstation, a monitor with C and assembly code, a terminal, mechanical keyboard, restrained navy and warm amber lighting, no people or logos, dark quiet space at the bottom for a separate HTML title.” Converted to WebP for the homepage masthead.
